@@ -11,6 +11,7 @@ Do **not** install global adapters (`concord adapters install`) or enable global
 ## 1. Choose & Keep One Session `agent_id`
 
 Pick a stable `agent_id` for the current conversation and reuse it in every Concord call during this session:
+
 - If you know your Antigravity `conversation_id`, derive an 8-hex suffix (or use `antigravity:<8-hex>`, e.g. `antigravity:8a0ef4fd`).
 - Otherwise generate one 8-hex id (e.g. via `node -e "console.log('antigravity:' + require('crypto').randomBytes(4).toString('hex'))"`) and keep using that exact id for the rest of this conversation.
 
