@@ -11,6 +11,7 @@ Do **not** install global adapters (`concord adapters install`) or enable global
 ## 1. Choose & Keep One Session `agent_id`
 
 Pick a stable `agent_id` for the current conversation and reuse it in every Concord call during this session:
+
 - Generate one 8-hex id once (e.g. `node -e "console.log('codex:' + require('crypto').randomBytes(4).toString('hex'))"`) and keep using that exact `codex:<8-hex>` id for the rest of this conversation.
 
 ## 2. Activate Concord in This Conversation

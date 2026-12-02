@@ -103,12 +103,15 @@ async function main() {
   const [toolName, rawJsonArg] = opts.positional;
 
   if (!toolName) {
-    console.error('Error: missing <tool_name>. Example: echo "{}" | node concord-call.mjs --agent codex:1234abcd inspect_work -');
+    console.error(
+      'Error: missing <tool_name>. Example: echo "{}" | node concord-call.mjs --agent codex:1234abcd inspect_work -',
+    );
     process.exit(2);
   }
 
   let toolArgs = {};
-  const rawInput = rawJsonArg === '-' || rawJsonArg === undefined ? await readStdinIfPiped() : rawJsonArg;
+  const rawInput =
+    rawJsonArg === '-' || rawJsonArg === undefined ? await readStdinIfPiped() : rawJsonArg;
   if (rawInput && rawInput.length > 0) {
     try {
       toolArgs = JSON.parse(rawInput);
@@ -157,7 +160,8 @@ async function main() {
   }
 
   function sendNotification(method, params) {
-    const payload = params === undefined ? { jsonrpc: '2.0', method } : { jsonrpc: '2.0', method, params };
+    const payload =
+      params === undefined ? { jsonrpc: '2.0', method } : { jsonrpc: '2.0', method, params };
     child.stdin.write(`${JSON.stringify(payload)}\n`);
   }
 
