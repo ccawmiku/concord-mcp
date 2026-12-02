@@ -55,7 +55,7 @@ Use inbox commands when working through the CLI. [Message states and receipts](.
 
 The TypeScript application exposes an MCP server over stdio, a CLI, and adapters
 for agent hosts. It uses SQLite through `better-sqlite3`. A repository store lives in
-`.concord/concord.db`; linked Git worktrees resolve to the primary checkout's store.
+`.concord/concord.db`. Linked Git worktrees resolve to the primary checkout's store.
 Global mode uses `~/.concord/global.db` for workspaces without repository setup.
 User settings live in `~/.concord/config.json`. `CONCORD_REPO_ROOT` can explicitly select
 the repository for a server process.

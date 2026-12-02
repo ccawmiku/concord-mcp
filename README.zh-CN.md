@@ -15,7 +15,7 @@ Concord 用于协调在同一仓库中工作的编程 Agent。Agent 可以领取
 ## 快速开始
 
 需要 Node.js 22.12 或更新版本。上游 npm 包提供 `concord` 命令和 `concord-mcp` 服务。
-安装后可选择上文的按需技能，或在需要协作的仓库中运行标准设置：
+安装后可选择上文的按需技能，或在需要协作的仓库中运行标准设置。
 
 ```sh
 npm install -g @concord-ai/concord-mcp
@@ -60,7 +60,7 @@ TypeScript 实现提供 stdio MCP 服务、CLI 和客户端适配器。SQLite �
 
 ## 开发
 
-使用 `package.json` 指定的 pnpm 版本，在仓库根目录运行：
+使用 `package.json` 指定的 pnpm 版本，在仓库根目录运行以下命令。
 
 ```sh
 pnpm install --frozen-lockfile
